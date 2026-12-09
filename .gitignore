@@ -2,3 +2,8 @@
 data/
 *.pth
 *.pt
+
+.venv/
+splits.csv
+.gradio/
+flagged/
