@@ -7,3 +7,6 @@ data/
 splits.csv
 .gradio/
 flagged/
+
+__pycache__/
+*.pyc
